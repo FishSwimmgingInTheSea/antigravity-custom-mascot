@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "activePets": [
+    "nova",
+    "volt"
+  ],
+  "scale": 1.0,
+  "patrol": true,
+  "autoCombo": true,
+  "autoComboIntervalMs": 18000,
+  "streamingAura": true,
+  "cdpPort": 0
+}

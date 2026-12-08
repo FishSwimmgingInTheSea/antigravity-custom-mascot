@@ -1,0 +1,12 @@
+.pet-daemon.pid
+daemon.log
+node_modules/
+*.tmp
+*.bak
+config.local.json
+# Keep personal / copyrighted custom character sprites local (only original demo pets nova/volt are committed)
+pets/*
+!pets/nova/
+!pets/volt/
+pets/*/preview.png
+pets/*/grid.png

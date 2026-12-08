@@ -1,0 +1,22 @@
+{
+  "name": "antigravity-custom-mascot",
+  "version": "1.0.0",
+  "description": "Standalone animated pixel/anime desktop pet engine for Google Antigravity IDE (zero external dependencies, unlimited custom pets, 60fps physics & cross-pet combos).",
+  "type": "module",
+  "main": "src/daemon.mjs",
+  "bin": {
+    "ag-pet": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs start",
+    "stop": "node src/cli.mjs stop",
+    "status": "node src/cli.mjs status",
+    "inject": "node src/cli.mjs inject",
+    "remove": "node src/cli.mjs remove",
+    "pets": "node src/cli.mjs list-pets"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

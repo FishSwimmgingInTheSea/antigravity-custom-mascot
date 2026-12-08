@@ -1,0 +1,13 @@
+{
+  "id": "nova",
+  "name": "Nova (星焰小狐)",
+  "sprite": "sprite.png",
+  "height": 68,
+  "faces": "left",
+  "headEnd": 0.48,
+  "legsStart": 0.76,
+  "eyeL": [0.34, 0.37],
+  "eyeR": [0.66, 0.37],
+  "hand": [0.50, 0.62],
+  "fxPreset": "flame"
+}
